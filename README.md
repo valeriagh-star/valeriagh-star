@@ -7,8 +7,8 @@ Soy estudiante de la carrera de Ciencias de la Computación con interés en el d
 ### 🛡️ Intereses Principales 
 
 Mi orientación se centra en:
-**Criptología y Seguridad Cibernética**
-**Desarrollo de Aplicaciones Funcionales**
+* **Criptología y Seguridad Cibernética**
+* **Desarrollo de Aplicaciones Funcionales**
 
 ### 💻 Tecnologías y Lenguajes Favoritos
 

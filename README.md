@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Valeria García.
 
-<!--
-**valeriagh-star/valeriagh-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Sobre mí
 
-Here are some ideas to get you started:
+Soy estudiante de la carrera de Ciencias de la Computación con interés en el desarrollo de software funcional y la ciberseguridad. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡️ Intereses Principales 
+
+Mi orientación se centra en:
+**Criptología y Seguridad Cibernética**
+**Desarrollo de Aplicaciones Funcionales**
+
+### 💻 Tecnologías y Lenguajes Favoritos
+
+Me gustaría saber más sobre:
+* Java, C++ y Python.
+* **Áreas de Enfoque:** Algoritmos de seguridad, estructuras de datos y desarrollo de aplicaciones.
